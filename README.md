@@ -1,8 +1,8 @@
 # Apakah Semua Air Sama?
 
 ![Competition](https://make.fun/badge/u-coral-stork-91-apakah-semua-air-sama-09b3382a.svg)
-![Rank](https://make.fun/badge/Humaedi95/apakah-semua-air-sama/rank.svg)
-![Reward](https://make.fun/badge/Humaedi95/apakah-semua-air-sama/reward.svg)
+![Rank](https://make.fun/badge/u-coral-stork-91-apakah-semua-air-sama-09b3382a/Humaedi95/apakah-semua-air-sama/rank.svg)
+![Reward](https://make.fun/badge/u-coral-stork-91-apakah-semua-air-sama-09b3382a/Humaedi95/apakah-semua-air-sama/reward.svg)
 
 Satu baris jawaban untuk pertanyaan: apakah semua air sama, dan kenapa?
 
